@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#121921">
+  <meta name="description" content="Baixe e instale o zinetv+ na sua Android TV ou TV Box com Android.">
+  <title>Baixe o zinetv+ para Android TV</title>
+  <style>
+    :root { color-scheme: dark; --bg: #121921; --line: #34434b; --ink: #f5f7f5; --muted: #c1cbd2; --lime: #d5ff4f; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font: 1.125rem/1.55 system-ui, sans-serif; }
+    main { max-width: 78rem; padding: clamp(1.5rem, 5vw, 5rem); margin: auto; }
+    .brand { font-size: clamp(1.6rem, 2.5vw, 2.4rem); font-weight: 850; letter-spacing: -.07em; margin: 0 0 clamp(2.25rem, 6vw, 5rem); }
+    .brand span { color: var(--lime); }
+    .layout { display: grid; grid-template-columns: 1.3fr 1fr; gap: clamp(2rem, 6vw, 6rem); align-items: start; }
+    h1 { margin: 0; max-width: 11ch; font-size: clamp(2.6rem, 5.8vw, 5.6rem); line-height: .98; letter-spacing: -.055em; }
+    h2 { margin: 0 0 1rem; font-size: clamp(1.5rem, 2.5vw, 2.15rem); letter-spacing: -.03em; }
+    .lead { margin: 1.35rem 0 2rem; color: var(--muted); font-size: clamp(1.125rem, 1.8vw, 1.45rem); }
+    .download { display: inline-flex; justify-content: center; align-items: center; min-height: 3.75rem; padding: .85rem 1.5rem; border-radius: .65rem; background: var(--lime); color: #151c0d; font-weight: 750; text-decoration: none; text-align: center; }
+    .download:hover { background: #e6ff9d; }
+    a:focus { outline: .2rem solid var(--ink); outline-offset: .4rem; }
+    .version { margin: .8rem 0 0; font-size: 1rem; color: var(--muted); }
+    .steps { border-top: .2rem solid var(--lime); padding-top: 1.25rem; }
+    ol { padding: 0 0 0 1.6em; margin: 0; }
+    li { padding: .75rem 0 .75rem .3rem; border-bottom: 1px solid var(--line); }
+    li::marker { color: var(--lime); font-weight: 750; }
+    li span { display: block; color: var(--muted); }
+    @media (max-width: 48rem) { .layout { grid-template-columns: 1fr; } }
+    @media (max-width: 32rem) { .download { width: 100%; } }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="brand" aria-label="zinetv mais"><span>zine</span>tv+</p>
+    <div class="layout">
+      <section aria-labelledby="welcome">
+        <h1 id="welcome">Bem-vindo ao zinetv+</h1>
+        <p class="lead">Baixe o aplicativo para sua Android TV ou TV Box com Android.</p>
+        <a class="download" href="https://github.com/zinetvplus/zinetv-plus-releases/releases/download/v1.0.43/zinetv-plus-1.0.43.apk" aria-describedby="version">Baixar o aplicativo</a>
+        <p class="version" id="version">Versão 1.0.43 · APK</p>
+      </section>
+      <section class="steps" aria-labelledby="install">
+        <h2 id="install">Como instalar na TV</h2>
+        <ol>
+          <li><strong>Baixe pela TV</strong><span>Abra esta página no navegador da TV e selecione Baixar o aplicativo.</span></li>
+          <li><strong>Abra o arquivo</strong><span>Se o navegador não abrir o APK, procure por ele em Downloads.</span></li>
+          <li><strong>Confirme a instalação</strong><span>Se o Android pedir, autorize a instalação pelo aplicativo que abriu o APK. Em seguida, selecione Instalar e depois Abrir.</span></li>
+        </ol>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
